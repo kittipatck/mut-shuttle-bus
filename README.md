@@ -4,7 +4,7 @@ A full-stack university shuttle booking and management system, built as a group 
 
 Passengers book seats and receive a QR ticket, drivers run their daily trips and scan tickets, and admins manage staff, users, routes and screen-level permissions.
 
-> Thai documentation (full table dictionary and architecture): [docs/README.th.md](docs/README.th.md)
+> ภาษาไทย: [docs/README.th.md](docs/README.th.md)
 
 ## Features
 
@@ -78,11 +78,14 @@ These are demo-only accounts created by the seed script.
 
 ## Team
 
-3-member group project.
+7-member group project for the Database System course.
 
-- [Your name] — [your role, e.g. UI screen design and prompting, requirement review]
-- [Teammate 2] — [role]
-- [Teammate 3] — [role]
+**UI mockup & front-end screens** (3 members, built collaboratively with AI assistance via Google AI Studio):
+- Kittipat C.
+- Rattaphumin K.
+- Voramate N.
+
+**Other members (4):** worked on the remaining parts of the project.
 
 ## Notes
 
