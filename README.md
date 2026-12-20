@@ -89,4 +89,4 @@ These are demo-only accounts created by the seed script.
 
 ## Notes
 
-Parts of this project were built with AI assistance (Google AI Studio). All three members iterated on the screens and features together.
+The UI mockup was built collaboratively by three members using Google AI Studio, then iterated together. Database design and other parts were handled by the remaining team members.
